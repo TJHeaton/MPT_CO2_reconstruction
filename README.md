@@ -97,8 +97,14 @@ This code performs the MCMC to estimate the calendar age uncertainty in the tuni
 
 This will create analogous plots to *001_Estimate_Cal_Age_Uncertainty_Marine_Cores.R* for each for the five marine cores. They are saved in the `output/Estimate_Cal_Age_Uncertainty/Individual_Cores` folder.
 
+## How to cite
+If you wish to cite this data and analysis please use:
 
+Heaton, T. J. (2026). TJHeaton/MPT_CO2_reconstruction: Glacial CO2 decline across the Mid-Pleistocene Transition (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24950392
 
+You can export the citation in different styles and formats by clicking the icon below:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24950392.svg)](https://doi.org/10.5281/zenodo.24950392)
 
 
 
